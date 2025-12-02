@@ -1,0 +1,8 @@
+﻿docker-compose : time="2025-12-01T17:16:19-03:00" level=warning msg="C:\\Users\\aluno\\Desktop\\PCC\\MERCADO-FULLSTACK\\docker-compose.yml: the attribute 
+`version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+No linha:1 caractere:1
++ docker-compose logs frontend 2>&1 | Out-File -Encoding UTF8 frontend- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (time="2025-12-0...tial confusion":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
