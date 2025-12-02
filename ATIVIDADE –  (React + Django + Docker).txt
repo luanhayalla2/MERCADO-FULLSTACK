@@ -1,0 +1,164 @@
+ATIVIDADE – Desenvolvimento de um Software Full Stack de Mercado (React + Django + Docker)
+Descrição Geral
+
+Nesta atividade, você irá projetar e desenvolver um sistema simples de gerenciamento de mercado, utilizando uma arquitetura full stack. O objetivo é praticar os principais conceitos de desenvolvimento frontend com React, backend com Django REST Framework e conteinerização com Docker.
+
+O sistema deve permitir o cadastro, listagem, edição e exclusão de produtos em um pequeno mercado.
+
+Objetivos da Atividade
+
+Compreender a estrutura básica de um projeto React e como consumir APIs.
+
+Construir uma API REST com Django e Django REST Framework.
+
+Criar uma comunicação entre frontend e backend utilizando JSON.
+
+Empacotar toda a aplicação (frontend + backend + banco) utilizando Docker.
+
+Organizar a solução em serviços utilizando Docker Compose.
+
+Funcionalidades Exigidas
+
+O sistema deverá conter os seguintes recursos:
+
+Backend (Django + Django REST Framework)
+
+Criar um projeto Django chamado mercado_backend.
+
+Criar um app chamado produtos.
+
+Implementar um model Produto, contendo:
+
+nome (string)
+
+preco (float)
+
+estoque (integer)
+
+Criar uma API REST com endpoints para:
+
+Listar produtos
+
+Criar produto
+
+Atualizar produto
+
+Excluir produto
+
+Configurar o backend para permitir requisições do frontend (CORS).
+
+Frontend (React)
+
+Criar um projeto React chamado mercado_frontend.
+
+Implementar uma interface contendo:
+
+Formulário para cadastrar produtos
+
+Lista de produtos cadastrados
+
+Botões para editar e excluir
+
+Consumir a API do backend utilizando fetch ou axios.
+
+Organizar os componentes de forma clara e modular.
+
+Infraestrutura (Docker + Docker Compose)
+
+Criar um Dockerfile para o backend.
+
+Criar um Dockerfile para o frontend.
+
+Configurar um serviço de banco de dados PostgreSQL utilizando Docker.
+
+Criar um arquivo docker-compose.yml com:
+
+Serviço backend
+
+Serviço frontend
+
+Serviço db
+
+Garantir que o frontend consiga consumir a API do backend via endereço dos containers.
+
+Entrega Esperada
+
+Você deve entregar:
+
+Estrutura completa do projeto contendo:
+
+/backend
+
+/frontend
+
+docker-compose.yml
+
+Código organizado em pastas e arquivos adequados.
+
+README explicando:
+
+Como rodar o projeto com Docker
+
+Como testar as funcionalidades
+
+Aplicação funcional acessível no navegador via localhost.
+
+Critérios de Avaliação
+
+Organização e clareza do código.
+
+Utilização adequada dos conceitos de React, Django e Docker.
+
+Funcionamento do CRUD de produtos.
+
+Estrutura funcional com Docker Compose.
+
+Qualidade da interface e experiência de uso.
+
+
+mercado_fullstack/
+│
+├── backend/
+│   ├── Dockerfile
+│   ├── manage.py
+│   ├── mercado_backend/
+│   │   ├── __init__.py
+│   │   ├── settings.py
+│   │   ├── urls.py
+│   │   ├── wsgi.py
+│   │   └── asgi.py
+│   └── produtos/
+│       ├── __init__.py
+│       ├── admin.py
+│       ├── apps.py
+│       ├── migrations/
+│       │   └── __init__.py
+│       ├── models.py
+│       ├── serializers.py
+│       ├── urls.py
+│       └── views.py
+│
+├── frontend/
+│   ├── Dockerfile
+│   ├── package.json
+│   ├── vite.config.js
+│   └── src/
+│       ├── App.jsx
+│       ├── main.jsx
+│       ├── components/
+│       │   ├── FormProduto.jsx
+│       │   └── ListaProdutos.jsx
+│       └── services/
+│           └── api.js
+│
+├── docker-compose.yml
+│
+└── README.md
+
+
+Backend Django REST completo
+✔ Frontend React com CRUD completo
+✔ Dockerfile do backend
+✔ Dockerfile do frontend
+✔ docker-compose.yml funcionando
+✔ README pronto para entrega
